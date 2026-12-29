@@ -1,0 +1,8 @@
+<resources>
+  <color name="fondo">#FDF2F4</color>
+  <style name="T" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:statusBarColor">#9F1239</item>
+    <item name="android:colorAccent">#BE123C</item>
+    <item name="android:windowBackground">@color/fondo</item>
+  </style>
+</resources>
